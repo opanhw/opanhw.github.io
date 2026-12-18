@@ -15,7 +15,7 @@ My research interest lies in natural language processing, multi-modal informatio
   
 2. **Safety and Security of Large Language Models** (Agent Memory Security, System Prompt Protection, etc.)
    * Investigating security vulnerabilities and safety risks in LLM systems, with a focus on memory formation and system prompt confidentiality, to improve their reliability, robustness, and trustworthiness.
-   * Projects: [MemForm](https://github.com/opanhw/MemForm).
+   * Projects: [MemForm](https://opanhw.github.io/MemForm).
 
 ## Publications
 
